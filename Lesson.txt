@@ -1,0 +1,8 @@
+1. First of all to access a variable from another class we have to use statements like
+main_screen = self.manager.get_screen('main')
+bmi_value = main_screen.bmi "Now bmi_value has same value as bmi of main "
+
+2. To run a function just before the screen is showed use :
+def on_pre_enter(self, *args):
+
+3. We have to renable the disable input text also rebind and bind things again 
